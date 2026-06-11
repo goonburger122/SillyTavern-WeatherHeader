@@ -1,0 +1,13 @@
+{
+    "display_name": "Weather Header",
+    "name": "WeatherHeader",
+    "version": "1.0.0",
+    "description": "Renders cinematic weather headers from payload blocks. No LumiverseHelper dependency. Drop-in replacement for gabi-cinematic-header rendering.",
+    "js": "index.js",
+    "css": "style.css",
+    "author": "goonburger122",
+    "homePage": "https://github.com/goonburger122/SillyTavern-WeatherHeader",
+    "requires": [],
+    "optional": [],
+    "tags": ["ui", "weather", "cinematic"]
+}

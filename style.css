@@ -1,0 +1,80 @@
+/* ── WeatherHeader Extension ─────────────────────────────────────────────── */
+
+.wh-cinematic-header,
+.gabi-cinematic-header {
+    position: relative;
+    width: 100%;
+    height: 210px;
+    overflow: hidden;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    display: block;
+}
+
+.wh-cinematic-header .wh-bg-wrap,
+.gabi-cinematic-header .wh-bg-wrap {
+    position: absolute;
+    inset: 0;
+}
+
+.wh-cinematic-header .header-bg-img,
+.gabi-cinematic-header .header-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 40%;
+    display: block;
+    transition: filter 0.4s ease;
+}
+
+.wh-cinematic-header .header-overlay,
+.gabi-cinematic-header .header-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.wh-cinematic-header .wh-content,
+.gabi-cinematic-header .wh-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 18px 22px;
+    color: #fff;
+    z-index: 2;
+}
+
+.wh-cinematic-header .wh-meta,
+.gabi-cinematic-header .wh-meta {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    opacity: 0.65;
+    margin-bottom: 5px;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-weight: 500;
+}
+
+.wh-cinematic-header .wh-sep,
+.gabi-cinematic-header .wh-sep {
+    opacity: 0.4;
+}
+
+.wh-cinematic-header .wh-condition,
+.gabi-cinematic-header .wh-condition {
+    font-size: 21px;
+    font-weight: 300;
+    letter-spacing: 0.03em;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+    font-family: 'Georgia', 'Times New Roman', serif;
+    line-height: 1.2;
+}
+
+/* Hide the raw payload block so it never shows */
+.wh-payload-hidden {
+    display: none !important;
+}
